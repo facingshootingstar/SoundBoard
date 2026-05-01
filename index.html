@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SoundBoard — Ambient Sound Mixer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app">
+    <header class="header">
+        <span class="logo">🎵 <b>Sound<span class="accent">Board</span></b></span>
+        <div class="master">
+            <label>Master</label>
+            <input type="range" min="0" max="100" value="80" id="master-vol" class="slider" oninput="setMaster()">
+        </div>
+    </header>
+    <div class="grid" id="grid"></div>
+</div>
+<script src="app.js"></script>
+</body></html>
